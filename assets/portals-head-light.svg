@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="40" viewBox="0 0 420 40" role="img" aria-label="02 Sites &amp; Portals">
+  <defs>
+    <style>
+      .sans { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="418" height="38" rx="8" fill="#f4f8fd" stroke="#c8dcf0" stroke-width="1.2" />
+  <polygon points="16,27 21,13 25,13 20,27" fill="#6fb6f5" />
+  <polygon points="24,27 29,13 33,13 28,27" fill="#f18793" />
+  <text x="42" y="24.5" class="mono" font-size="11.5" font-weight="700" fill="#546476">02 // SITES &amp; PORTALS</text>
+  <rect x="334" y="11" width="72" height="18" rx="9" fill="#fdebee" />
+  <text x="370" y="23.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#a23342">LINKS</text>
+</svg>
